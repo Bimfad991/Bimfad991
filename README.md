@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hello world, I'm Bimfad991 🙌
 
-<!--
-**Bimfad991/Bimfad991** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Freelance developer. Probably reading docs.
 
-Here are some ideas to get you started:
+> Backend engineer | C & Linux. Thinking about type systems. Into board games. 🧩
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you do outside of code?**
+Into plants. Weekends are for side projects and long walks.
+
+**What are you working on right now?**
+Learning Python and Bash; Building a data pipeline.
+
+**What do you work with?**
+Python, Go & Rust, TypeScript & Next.js, Elixir, TypeScript & Node.js, C++, Python & FastAPI, JavaScript.
